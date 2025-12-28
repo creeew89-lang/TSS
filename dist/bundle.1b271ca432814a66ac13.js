@@ -1,0 +1,1 @@
+(()=>{"use strict";const e=window.matchMedia?.("(prefers-color-scheme: dark)").matches??!1;document.body.classList.toggle("dark",e),console.log("TypeScript → JavaScript done")})();
